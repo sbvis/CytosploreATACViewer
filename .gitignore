@@ -1,0 +1,2 @@
+# Ignore macOS metadata files in all directories
+.DS_Store
