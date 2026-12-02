@@ -89,6 +89,7 @@ These resources explain how the ATAC Viewer fits into the Cytosplore and ManiVau
 - [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot#readme): scatterplot implementation and build requirements.
 - [PcaPlugin](https://github.com/ManiVaultStudio/PcaPlugin#readme): PCA analysis component used by the viewer.
 - [GeneSurfer ATAC branch](https://github.com/ManiVaultStudio/GeneSurfer/tree/release/core_bican_bg/bican_bg): gene and ATAC-peak search implementation used in this workflow.
+- [ATAC Viewer blog post](https://sbvis.github.io/project_blogs/?post=atacviewer): system design process description.
 
 ## Cytosplore Viewer ecosystem
 
