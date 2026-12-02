@@ -17,14 +17,14 @@ Cytosplore ATAC Viewer combines project-specific plugins with shared ManiVault c
 
 ### Components developed for Cytosplore ATAC Viewer
 
-| Repository | Role | Contributors |
+| Repository | Role | Code Contributors |
 | --- | --- | :---: |
 | [ATACControllerPlugin](https://github.com/ManiVaultStudio/ATACControllerPlugin) | Provides the ATAC-specific controller for coordinating the viewer workflow and linked interactions. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/ATACControllerPlugin&columns=6)](https://github.com/ManiVaultStudio/ATACControllerPlugin/graphs/contributors) |
 | [ProjectAveragesPlugin](https://github.com/ManiVaultStudio/ProjectAveragesPlugin) | Computes project-level averages used to summarize data in the viewer. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/ProjectAveragesPlugin&columns=6)](https://github.com/ManiVaultStudio/ProjectAveragesPlugin/graphs/contributors) |
 
 ### Reused ManiVault components
 
-| Repository | Role | Contributors |
+| Repository | Role | Code Contributors |
 | --- | --- | :---: |
 | [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/core&columns=6)](https://github.com/ManiVaultStudio/core/graphs/contributors) |
 | [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides linked scatterplot views for spatial and embedding data. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/Scatterplot&columns=6)](https://github.com/ManiVaultStudio/Scatterplot/graphs/contributors) |
