@@ -17,19 +17,19 @@ Cytosplore ATAC Viewer combines project-specific plugins with shared ManiVault c
 
 ### Components developed for Cytosplore ATAC Viewer
 
-| Repository | Role |
-| --- | --- |
-| [ATACControllerPlugin](https://github.com/ManiVaultStudio/ATACControllerPlugin) | Provides the ATAC-specific controller for coordinating the viewer workflow and linked interactions. |
-| [ProjectAveragesPlugin](https://github.com/ManiVaultStudio/ProjectAveragesPlugin) | Computes project-level averages used to summarize data in the viewer. |
+| Repository | Role | Contributors |
+| --- | --- | :---: |
+| [ATACControllerPlugin](https://github.com/ManiVaultStudio/ATACControllerPlugin) | Provides the ATAC-specific controller for coordinating the viewer workflow and linked interactions. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/ATACControllerPlugin&columns=6)](https://github.com/ManiVaultStudio/ATACControllerPlugin/graphs/contributors) |
+| [ProjectAveragesPlugin](https://github.com/ManiVaultStudio/ProjectAveragesPlugin) | Computes project-level averages used to summarize data in the viewer. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/ProjectAveragesPlugin&columns=6)](https://github.com/ManiVaultStudio/ProjectAveragesPlugin/graphs/contributors) |
 
 ### Reused ManiVault components
 
-| Repository | Role |
-| --- | --- |
-| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. |
-| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides linked scatterplot views for spatial and embedding data. |
-| [PcaPlugin](https://github.com/ManiVaultStudio/PcaPlugin) | Provides PCA analysis for user-selected ATAC peaks or genes. |
-| [GeneSurfer (ATAC branch)](https://github.com/ManiVaultStudio/GeneSurfer/tree/release/core_bican_bg/bican_bg) | Supports searching between ATAC peak-accessibility patterns and RNA gene-expression patterns. |
+| Repository | Role | Contributors |
+| --- | --- | :---: |
+| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/core&columns=6)](https://github.com/ManiVaultStudio/core/graphs/contributors) |
+| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides linked scatterplot views for spatial and embedding data. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/Scatterplot&columns=6)](https://github.com/ManiVaultStudio/Scatterplot/graphs/contributors) |
+| [PcaPlugin](https://github.com/ManiVaultStudio/PcaPlugin) | Provides PCA analysis for user-selected ATAC peaks or genes. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/PcaPlugin&columns=6)](https://github.com/ManiVaultStudio/PcaPlugin/graphs/contributors) |
+| [GeneSurfer (ATAC branch)](https://github.com/ManiVaultStudio/GeneSurfer/tree/release/core_bican_bg/bican_bg) | Supports searching between ATAC peak-accessibility patterns and RNA gene-expression patterns. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/GeneSurfer&columns=6)](https://github.com/ManiVaultStudio/GeneSurfer/graphs/contributors) |
 
 ## Installers
 
